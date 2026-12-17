@@ -12,11 +12,10 @@
 
 Software engineer who loves great architecture builds and design, clean APIs and some good tech humor.
 
-🔭 &nbsp;I'm currently working on **a real time collaboration engine**  
-🌱 &nbsp;I'm currently learning **Rust and Game development**  
-👯 &nbsp;I'm looking to collaborate on **open source projects**  
-🤔 &nbsp;I'm looking for help with **open source projects of my own**  
-💬 &nbsp;Ask me about **API Design, Python, Angular, DevOps**  
+🔭 &nbsp;I'm currently working on: **a real time collaboration engine**  
+🌱 &nbsp;I'm currently learning: **Rust and Game development**  
+👯 &nbsp;I'm looking to collaborate on: **open source projects**  
+💬 &nbsp;Ask me about: **API Design, Python, Angular, DevOps**  
 ⚡ &nbsp;Fun fact: **I rarely encounter bugs. I write the correct code to begin with**
 
 ### 🛠️ Tech Stack
