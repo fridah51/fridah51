@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=520&height=44&lines=I%20do%20software%20engineering;I%20love%20building%20worlds%20with%20code" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=f778ba&center=true&vCenter=true&width=520&height=44&lines=I%20do%20software%20engineering;I%20love%20building%20worlds%20with%20code" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
