@@ -1,8 +1,6 @@
-## Hi there 👋
-
 <p align="center">
   <a href="https://github.com/fridah51">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Fridah%20Wanjiku" alt="Hello! I&#39;m Fridah Wanjiku" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=8957e5&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Fridah%20Wanjiku" alt="Hello! I&#39;m Fridah Wanjiku" />
   </a>
 </p>
 
@@ -18,10 +16,9 @@ Software engineer who loves great architecture builds and design, clean APIs and
 🌱 &nbsp;I'm currently learning **Rust and Game development**  
 👯 &nbsp;I'm looking to collaborate on **open source projects**  
 🤔 &nbsp;I'm looking for help with **open source projects of my own**  
-💬 &nbsp;Ask me about **API Design, Python, Angular**  
-😄 &nbsp;Pronouns: **she/her**  
-⚡ &nbsp;Fun fact: **I rarely struggle with bugs. I write the correct code to begin with**
-📫 &nbsp;How to reach me: **fridahdev@gmail.com**
+💬 &nbsp;Ask me about **API Design, Python, Angular, DevOps**  
+⚡ &nbsp;Fun fact: **I rarely encounter bugs. I write the correct code to begin with**
+
 ### 🛠️ Tech Stack
 
 <p align="left">
@@ -62,7 +59,7 @@ Software engineer who loves great architecture builds and design, clean APIs and
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=fridah51&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=fridah51&layout=compact&theme=tokyonight&title_color=8957e5&icon_color=8957e5&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 ### 💭 Dev Quote
@@ -73,4 +70,3 @@ Software engineer who loves great architecture builds and design, clean APIs and
 
 ---
 <p align="center"><i>⭐️ From <a href="https://github.com/fridah51">fridah51</a></i></p>
-
